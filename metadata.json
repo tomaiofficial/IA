@@ -1,0 +1,6 @@
+{
+  "name": "Astra AI - IA Vocale Réaliste",
+  "description": "IA vocale intelligente et conversationnelle style ChatGPT. Discutez à voix haute avec une vraie voix neuronale ultra-réaliste sur n'importe quel sujet.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
